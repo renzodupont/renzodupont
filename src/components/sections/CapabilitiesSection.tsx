@@ -17,11 +17,9 @@ export default function CapabilitiesSection() {
         <div className="mb-4">
           <span className="font-mono text-xs text-accent uppercase tracking-widest">What I take on</span>
         </div>
-        <BlurText
-          text="The work that usually has no owner"
-          className="font-display text-3xl md:text-4xl font-bold text-text-primary mb-4"
-          delay={0.05}
-        />
+        <h2 className="font-display text-3xl md:text-4xl font-bold text-text-primary mb-4">
+          <BlurText text="The work that usually has no owner" delay={0.05} />
+        </h2>
         <p className="text-text-muted max-w-2xl mb-12 leading-relaxed">
           Most teams can write features. What stalls them is everything around the features: how code
           ships, who checks what the AI wrote, and whether anyone looked at security before launch. That

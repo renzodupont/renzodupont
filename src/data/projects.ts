@@ -1,139 +1,121 @@
 /**
- * Selected client work. Every claim must be traceable to /resume, a live URL,
- * or work Renzo can walk through in a conversation.
+ * Selected client work, rendered as a bento grid (see SelectedWorkSection).
  *
- * This is a portfolio, not a timeline: no periods, no "Present". The current
- * employer never appears here.
+ * Each project speaks twice: `headline` is for an owner (what changed for the
+ * business), `stack` and `highlights` are for an engineer (how). Every claim
+ * must be traceable to /resume, a live URL, or work Renzo can walk through.
  *
- * `featured` projects get a full card (context, problem, what I did, outcomes);
- * the rest get a compact card.
+ * Rules: a portfolio, not a timeline (no dates, no "Present"); the current
+ * employer never appears; no em dashes in any copy.
+ *
+ * Order and `size` are fixed together: on desktop the seven tiles fill a
+ * 4 x 3 grid exactly (large = 2x2, wide = 2x1, small = 1x1).
  */
 
 import type { CapabilityId } from './capabilities'
+
+export type TileSize = 'large' | 'wide' | 'small'
 
 export interface Project {
   slug: string
   company: string
   role: string
-  /** One line on what the organization was, so the constraints make sense. */
-  context: string
-  /** Featured only: the situation before. */
-  problem?: string
-  /** What Renzo did. Concrete and systems-level. */
-  work: string[]
+  size: TileSize
+  /** One sentence for an owner: what changed. */
+  headline: string
+  /** Large and wide tiles only: short technical bullets. */
+  highlights?: string[]
+  /** Short technical line, shown on every tile. */
+  stack: string[]
   capabilities: CapabilityId[]
-  outcomes?: { value: string; label: string }[]
-  links?: { label: string; href: string }[]
-  featured?: boolean
+  metrics?: { value: string; label: string }[]
+  link?: { label: string; href: string }
 }
 
 export const projects: Project[] = [
   {
     slug: 'gargle',
     company: 'Gargle',
-    role: 'Senior Engineer · IT & Development Manager',
-    featured: true,
-    context:
-      'An 80-person dental marketing company running sales, marketing, service, and finance on a heavily customized Salesforce org and 15+ connected platforms.',
-    problem:
-      'The stack had grown by accretion: redundant tools, unclear ownership, and structural work like org merges outsourced at $20K+ per engagement. Releases depended on whoever remembered the steps.',
-    work: [
-      'Took sole ownership of the Salesforce org and the surrounding stack: data model, integrations, internal tools, reporting, and cloud infrastructure',
-      'Owned release engineering: GitHub-based CI/CD, a sandbox strategy across partial and full-copy environments, and test coverage standards',
-      'Set up the code-review guardrails that let junior engineers ship to production safely using Claude Code and other AI coding tools',
-      'Ran org merges and splits in-house with zero downtime: staged Apex batch migrations, validation triggers, and data-integrity checks',
-      'Consolidated redundant tools and reallocated licenses, cutting technology spend by 75% without removing capability',
-      'Led a 5-person development and analytics team through sprint planning, code review, and deployments',
+    role: 'Senior Engineer, IT & Development Manager',
+    size: 'large',
+    headline:
+      'Took over a 15-platform stack nobody fully owned, cut what it cost by 75%, and made releases routine.',
+    highlights: [
+      'GitHub CI/CD, sandbox strategy, and test coverage standards on every release',
+      'Review guardrails so junior engineers ship safely with Claude Code',
+      'Org merges and splits run in-house with staged Apex batch migrations',
+      'Led a 5-person development and analytics team',
     ],
+    stack: ['Salesforce', 'Apex', 'GitHub Actions', 'Node.js', 'Python', 'AWS'],
     capabilities: ['pipelines', 'agentic', 'leadership'],
-    outcomes: [
-      { value: '75%', label: 'technology spend reduced' },
-      { value: '20%', label: 'client retention increase' },
-      { value: '15+', label: 'platforms under one owner' },
+    metrics: [
+      { value: '75%', label: 'less tech spend' },
+      { value: '20%', label: 'better retention' },
+      { value: '0', label: 'downtime on migrations' },
     ],
   },
   {
     slug: 'dental-marketing',
     company: 'DentalMarketing.net',
-    role: 'Fractional CTO · previously Team Leader & Developer',
-    featured: true,
-    context:
-      'A dental marketing SaaS whose reporting had not kept pace with the business. Campaign data lived apart from CRM records, and everyone read stale exports.',
-    problem:
-      'Leadership could not see campaign performance against client outcomes without manual assembly, and call scoring, the product’s core quality signal, was a slow manual process.',
-    work: [
-      'Rebuilt reporting end to end: .NET Web APIs as the single governed data layer behind both executive and client dashboards',
-      'Connected campaign data to CRM records over REST so performance and client engagement lived in one place',
-      'Redesigned the call-scoring system, removing the manual review loop that gated the core metric',
-      'Led a distributed engineering team across India, Nepal, and the Philippines, introducing scrum practices that improved release quality across time zones',
+    role: 'Fractional CTO',
+    size: 'wide',
+    headline: 'Gave leadership and clients one view of campaign results they could trust.',
+    highlights: [
+      '.NET Web APIs as one governed data layer for executive and client dashboards',
+      'Led a distributed team across India, Nepal, and the Philippines',
     ],
+    stack: ['.NET', 'React', 'Angular', 'Salesforce', 'AWS'],
     capabilities: ['leadership', 'pipelines'],
-    outcomes: [
-      { value: '60%', label: 'call-scoring efficiency gain' },
-      { value: '40%', label: 'cost reduction' },
-      { value: '30%', label: 'productivity increase' },
-    ],
+    metrics: [{ value: '60%', label: 'faster call scoring' }],
   },
   {
     slug: 'honeygrid',
     company: 'HoneyGrid',
     role: 'Senior Software Engineer',
-    context: 'A digital marketing platform generating personalized landing pages and direct-mail postcards with AI.',
-    work: [
-      'Built generative-AI content pipelines on Cloudflare (Workers, D1, R2, KV) across multiple LLM providers',
-      'Shipped the landing-page and postcard authoring flows, from template creation through editing',
-      'Hardened file-upload and import paths so customer-supplied designs could not break the pipeline',
-    ],
+    size: 'small',
+    headline: 'AI-generated landing pages and postcards, built for messy customer files.',
+    stack: ['Cloudflare Workers', 'D1', 'R2', 'LLMs'],
     capabilities: ['agentic', 'security'],
   },
   {
     slug: 'dpp',
     company: 'Dental Purchasing Partners',
-    role: 'Product Architect & Software Engineer',
-    context: 'A dental buying group building software for its member practices and the professionals who staff them.',
-    work: [
-      'Designed and built a staffing marketplace for practices and credentialed professionals, on React and a Cloudflare Worker API',
-      'Built a referrals app with an audit log on every user action and manual approval before any payout',
-      'Kept test and live payment keys separate, so nothing moves real money until launch',
-      'Advised the client on password managers, passkeys, and sharing credentials securely',
-    ],
+    role: 'Product Architect',
+    size: 'small',
+    headline: 'Staffing and referral apps with full audit logs and approval-gated payouts.',
+    stack: ['React', 'Workers', 'Stripe', 'Audit logs'],
     capabilities: ['security', 'leadership'],
   },
   {
     slug: 'agency-ops',
     company: 'GOATcmo & C&B Partners',
-    role: 'Data migration & tech-stack strategy',
-    context: 'Marketing and business-services teams that had outgrown the tools they ran their operations on.',
-    work: [
-      'Planned and ran data migrations off project-management tools the teams had outgrown',
-      'Turned a one-off migration script into a reusable integration the next client could run themselves',
-      'Mapped what each team actually needed from its stack before recommending what to keep, merge, or drop',
-    ],
+    role: 'Migration & stack strategy',
+    size: 'small',
+    headline: 'Moved teams off tools they outgrew, and made the migration reusable.',
+    stack: ['Data migration', 'Integrations'],
     capabilities: ['leadership', 'pipelines'],
   },
   {
     slug: 'openava',
     company: 'OpenAva',
     role: 'Founder',
-    context: 'A multi-tenant, white-label business platform shipping as Ava CRM and Agency OS.',
-    work: [
-      'Architected PostgreSQL tenant isolation behind a single versioned REST API that every client uses',
-      'Runs agentic development: a request in Slack opens a GitHub issue, and a scheduled agent picks it up within the hour',
-      'Moved AI background jobs (lead scoring, next-step suggestions) to self-hosted LLM workers to keep cloud costs flat',
+    size: 'wide',
+    headline: 'My own platform, where I run agentic engineering every day.',
+    highlights: [
+      'A Slack request opens a GitHub issue; a scheduled agent picks it up within the hour',
+      'Self-hosted LLM workers run lead scoring without raising cloud costs',
     ],
+    stack: ['PostgreSQL', 'TypeScript', 'React', 'Self-hosted LLMs'],
     capabilities: ['agentic', 'pipelines'],
-    links: [{ label: 'getopenava.com', href: 'https://getopenava.com' }],
+    link: { label: 'getopenava.com', href: 'https://getopenava.com' },
   },
   {
     slug: 'credilit',
     company: 'Credilit',
     role: 'Fractional CTO',
-    context: 'A credit administrator with more than 40 years in business, running loan origination by phone.',
-    work: [
-      'Led an 11-year modernization from phone-driven origination to client and broker self-service',
-      'Built ASP.NET portals on live Salesforce records, keeping the CRM as the one system of record',
-      'Automated accounting workflows; the program saved more than $20K a year',
-    ],
+    size: 'small',
+    headline: 'Took a 40-year-old lender from phone calls to self-service. $20K+ saved a year.',
+    stack: ['ASP.NET', 'Salesforce', 'Azure'],
     capabilities: ['leadership', 'security'],
   },
 ]

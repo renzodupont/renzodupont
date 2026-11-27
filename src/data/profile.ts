@@ -15,7 +15,7 @@
 export const profile = {
   name: 'Renzo Dupont',
   title: 'Technical leader who gets it shipped',
-  tagline: 'I take stuck technical work and get it shipped — with the pipelines and guardrails that keep it shipping.',
+  tagline: 'I take stuck technical work and get it shipped, with the pipelines and guardrails that keep it shipping.',
   subtitle:
     'Hands-on engineer and technical lead with 18+ years of experience. I own delivery pipelines, set up agentic engineering that teams can trust, and review systems for security before they ship.',
   location: 'Lehi, Utah',

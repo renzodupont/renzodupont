@@ -12,13 +12,9 @@ export default function ContactSection() {
             <span className="font-mono text-xs text-accent uppercase tracking-widest">Contact</span>
           </div>
           {/* BlurText's root is an inline-flex span; centering comes from the parent. */}
-          <div className="text-center mb-4">
-            <BlurText
-              text="Tell me what you're trying to ship"
-              className="font-display text-3xl md:text-4xl font-bold text-text-primary"
-              delay={0.05}
-            />
-          </div>
+          <h2 className="text-center mb-4 font-display text-3xl md:text-4xl font-bold text-text-primary">
+            <BlurText text="Tell me what you're trying to ship" delay={0.05} />
+          </h2>
           <p className="text-text-muted text-center max-w-xl mx-auto mb-10 leading-relaxed">
             A stuck release, an AI workflow nobody trusts yet, or a system that needs a security look
             before launch. Book a short call or send an email with a few lines of context.

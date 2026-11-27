@@ -1,25 +1,25 @@
 # Renzo Dupont
 
-> Technical leader and hands-on engineer with 18+ years shipping production systems. Delivery pipelines, agentic engineering with guardrails, and security reviews.
+> Technical leader and hands-on engineer with 18+ years shipping production systems. I take stuck technical work and get it shipped, with the pipelines and guardrails that keep it shipping.
 
 - Website: https://renzodupont.com
 - Email: renzo@renzodupont.com
 - Book a call: https://calendly.com/renzo-startupp/30min
-- Location: Lehi, Utah
+- Location: Lehi, Utah. Works in English and Spanish with teams across the U.S. and Latin America.
 
 ## What I take on
 
 - Pipeline ownership: GitHub Actions CI/CD, branch protection and approvals, release and migration scripting, environment strategy, resource and capacity planning.
-- Agentic engineering: agent orchestration (issue-to-pull-request flows, scheduled agents), guardrails for AI-written code, self-hosted LLM workers.
-- Security review: architecture and code reviews, audit logging, separation of test and live keys, least-privilege access, team security training. Engineering practice, not compliance consulting.
-- Technical leadership: assessments and roadmaps, oversight of development partners, platform consolidation, data migrations and tech-stack strategy.
+- Agentic engineering: agent orchestration (issue to pull request flows, scheduled agents, chat-triggered tasks), guardrails for AI-written code, self-hosted LLM workers, bring-your-own-key AI design.
+- Security review: architecture and code reviews, audit logging, separate test and live keys, approval gates on money movement, least-privilege access, team security training. This is engineering practice, not compliance consulting.
+- Technical leadership: assessments and roadmaps for founders, oversight of development partners and distributed teams, platform consolidation, data migrations and tech-stack strategy.
 
 ## Selected work
 
-- Gargle — owned the full technology stack (15+ platforms), CI/CD and sandbox strategy, AI-coding guardrails, zero-downtime org merges, 75% spend reduction.
-- DentalMarketing.net — fractional CTO; rebuilt reporting on governed .NET APIs; led a distributed team.
-- HoneyGrid — generative-AI content pipelines on Cloudflare.
-- Dental Purchasing Partners — staffing marketplace and referrals app with audit logging and approval-gated payouts.
-- GOATcmo & C&B Partners — data migrations and tech-stack strategy.
-- OpenAva — founder; multi-tenant platform with agentic development workflow.
-- Credilit — fractional CTO; 11-year modernization onto Salesforce-backed self-service portals.
+- Gargle (Senior Engineer, IT & Development Manager): took over a 15-platform stack nobody fully owned, cut technology spend 75%, and made releases routine with GitHub CI/CD, sandbox strategy, test coverage standards, and review guardrails for engineers using Claude Code. Zero-downtime org merges via staged Apex batch migrations. Led a 5-person team.
+- DentalMarketing.net (Fractional CTO): one trusted view of campaign results for leadership and clients, built on .NET Web APIs as a single governed data layer. 60% faster call scoring. Led a distributed team across India, Nepal, and the Philippines.
+- HoneyGrid (Senior Software Engineer): AI-generated landing pages and postcards on Cloudflare Workers, D1, R2, and KV with multiple LLM providers, hardened against messy customer files.
+- Dental Purchasing Partners (Product Architect): a staffing marketplace and referral app on React and Cloudflare Workers, with audit logs on every action and approval-gated payouts.
+- GOATcmo and C&B Partners (Migration and stack strategy): moved teams off tools they outgrew and turned the migration into a reusable integration.
+- OpenAva (Founder): multi-tenant platform where agentic engineering runs daily. A Slack request opens a GitHub issue that a scheduled agent picks up within the hour; self-hosted LLM workers run lead scoring without raising cloud costs.
+- Credilit (Fractional CTO): took a 40-year-old lender from phone calls to self-service on ASP.NET, Salesforce, and Azure, saving more than $20K a year.

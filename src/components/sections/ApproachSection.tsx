@@ -35,11 +35,9 @@ export default function ApproachSection() {
           <div className="mb-4">
             <span className="font-mono text-xs text-accent uppercase tracking-widest">How I work</span>
           </div>
-          <BlurText
-            text="Getting it done, without the drama"
-            className="font-display text-3xl md:text-4xl font-bold text-text-primary mb-4"
-            delay={0.05}
-          />
+          <h2 className="font-display text-3xl md:text-4xl font-bold text-text-primary mb-4">
+            <BlurText text="Getting it done, without the drama" delay={0.05} />
+          </h2>
           <p className="text-text-muted max-w-2xl mb-12 leading-relaxed">
             Every engagement is scoped, with clear deliverables and a clean handoff. Here is how it runs.
           </p>

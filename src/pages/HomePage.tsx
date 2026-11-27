@@ -16,7 +16,7 @@ export default function HomePage() {
   return (
     <div className="min-h-screen bg-dark-900 text-text-primary">
       <PageMeta
-        title={`${profile.name} — ${profile.title}`}
+        title={`${profile.name} | ${profile.title}`}
         description={description}
         canonicalUrl="https://renzodupont.com"
         ogImage="https://renzodupont.com/images/profile.jpg"
