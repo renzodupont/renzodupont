@@ -1,34 +1,34 @@
 /**
  * Single source of truth for identity, contact, and headline numbers.
- * Every number here must be defensible in an interview and consistent with /resume.
  *
- * Framing note: this site is a long-lived professional portfolio, not a job-search
- * landing page. It carries no availability, sponsorship, or "looking for work"
- * language — that kind of copy goes stale the day a role is signed and is awkward
- * to leave up while employed. A strong body of work reads as hireable on its own;
- * anyone recruiting can find the resume and the email.
+ * Framing: this single page is for scoped technical engagements outside Renzo's
+ * full-time employment. Rules for every line of copy on it:
+ *  - Never name the current employer, its systems, or its job title. The current
+ *    employer appears only on the URL-only resume pages.
+ *  - No availability or capacity claims ("available now", "20 hrs/week").
+ *  - Security is offered as engineering practice (pipelines, guardrails, reviews,
+ *    training), never as compliance / audit-readiness consulting.
+ *  - Client work is a portfolio, not a timeline: no "Present", no overlapping dates.
+ * Every number must be defensible and consistent with /resume.
  */
 
 export const profile = {
   name: 'Renzo Dupont',
-  title: 'Salesforce & Software Engineer',
-  subtitle: '18+ years building business systems, integrations, automation, and software platforms.',
+  title: 'Technical leader who gets it shipped',
+  tagline: 'I take stuck technical work and get it shipped — with the pipelines and guardrails that keep it shipping.',
+  subtitle:
+    'Hands-on engineer and technical lead with 18+ years of experience. I own delivery pipelines, set up agentic engineering that teams can trust, and review systems for security before they ship.',
   location: 'Lehi, Utah',
   languages: 'English, Spanish',
-  focus: 'Salesforce development, administration, integrations, and business systems',
   email: 'renzo@renzodupont.com',
+  booking: 'https://calendly.com/renzo-startupp/30min',
   linkedin: 'https://www.linkedin.com/in/renzo-dupont-b9797941/',
   github: 'https://github.com/renzodupont',
 } as const
 
-/**
- * Hero stats. Each one traces to a specific line in /resume.
- * Deliberately does NOT include "80+ team size" — that was the size of the
- * company, not the team led (5 engineers + analysts), and the mismatch with
- * the resume is the kind of thing that gets a candidate quietly dropped.
- */
+/** Hero stats. Each traces to a line in /resume and needs no employer name. */
 export const stats = [
-  { value: '18+', label: 'Years of experience' },
-  { value: '15+', label: 'Platforms & technologies' },
-  { value: '5', label: 'Engineers led' },
+  { value: '18+', label: 'Years shipping production systems' },
+  { value: '15+', label: 'Platforms integrated under one owner' },
+  { value: 'Zero', label: 'Downtime across org merges and splits' },
 ] as const

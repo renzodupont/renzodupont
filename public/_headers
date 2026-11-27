@@ -1,0 +1,27 @@
+# Resumes are reachable by direct URL only: keep them out of search results.
+/resume
+  X-Robots-Tag: noindex, nofollow
+/resume/*
+  X-Robots-Tag: noindex, nofollow
+/resume-admin
+  X-Robots-Tag: noindex, nofollow
+/resume-admin/*
+  X-Robots-Tag: noindex, nofollow
+/resume-pm
+  X-Robots-Tag: noindex, nofollow
+/resume-pm/*
+  X-Robots-Tag: noindex, nofollow
+/resume-it-director
+  X-Robots-Tag: noindex, nofollow
+/resume-it-director/*
+  X-Robots-Tag: noindex, nofollow
+/resume-engineer
+  X-Robots-Tag: noindex, nofollow
+/resume-engineer/*
+  X-Robots-Tag: noindex, nofollow
+/resume-fractional
+  X-Robots-Tag: noindex, nofollow
+/resume-fractional/*
+  X-Robots-Tag: noindex, nofollow
+/resumes/*
+  X-Robots-Tag: noindex, nofollow

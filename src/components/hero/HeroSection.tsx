@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom'
 import Aurora from '../Aurora'
 import CanvasHero from '../CanvasHero'
 import HeroEntrance from './HeroEntrance'
@@ -35,7 +34,7 @@ export default function HeroSection() {
               className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-accent/20 bg-accent/[0.06] mb-6"
             >
               <span className="text-xs font-mono text-accent">
-                {profile.location}
+                Technical leadership · Hands-on delivery
               </span>
             </div>
 
@@ -47,9 +46,8 @@ export default function HeroSection() {
               {profile.name}
             </h1>
 
-            {/* Single title — recruiters filter on one, not three */}
-            <div data-hero="headline-accent" className="text-xl md:text-2xl mb-6">
-              <span className="gradient-text font-semibold">{profile.title}</span>
+            <div data-hero="headline-accent" className="text-xl md:text-2xl mb-6 max-w-xl leading-snug">
+              <span className="gradient-text font-semibold">{profile.tagline}</span>
             </div>
 
             {/* Subtext */}
@@ -60,18 +58,23 @@ export default function HeroSection() {
             {/* CTAs */}
             <div data-hero="cta" className="flex flex-wrap gap-4 mb-10">
               <a
+                href={profile.booking}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-primary px-7 py-3 text-sm font-semibold"
+              >
+                Book a call
+              </a>
+              <a
                 href="#work"
                 onClick={e => {
                   e.preventDefault()
                   document.getElementById('work')?.scrollIntoView({ behavior: 'smooth' })
                 }}
-                className="btn-primary px-7 py-3 text-sm font-semibold"
+                className="btn-secondary px-7 py-3 text-sm font-semibold"
               >
-                See my work
+                See the work
               </a>
-              <Link to="/resume" className="btn-secondary px-7 py-3 text-sm font-semibold">
-                Read my resume
-              </Link>
             </div>
 
             {/* Stats */}

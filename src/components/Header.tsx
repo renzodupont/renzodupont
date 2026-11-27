@@ -1,11 +1,11 @@
 import { useState, useEffect, useRef } from 'react'
 import { Link, useLocation } from 'react-router-dom'
+import { profile } from '../data/profile'
 
 const NAV = [
+  { id: 'services', label: 'What I do' },
   { id: 'work', label: 'Work' },
-  { id: 'approach', label: 'Approach' },
-  { id: 'stack', label: 'Stack' },
-  { id: 'about', label: 'About' },
+  { id: 'approach', label: 'How I work' },
   { id: 'contact', label: 'Contact' },
 ]
 
@@ -72,9 +72,9 @@ export default function Header() {
               {label}
             </button>
           ))}
-          <Link to="/resume" className="btn-primary text-sm px-5 py-2">
-            Resume
-          </Link>
+          <a href={profile.booking} target="_blank" rel="noopener noreferrer" className="btn-primary text-sm px-5 py-2">
+            Book a call
+          </a>
         </nav>
 
         {/* Mobile hamburger */}
@@ -101,9 +101,9 @@ export default function Header() {
               {label}
             </button>
           ))}
-          <Link to="/resume" className="btn-primary text-sm px-5 py-2 text-center">
-            Resume
-          </Link>
+          <a href={profile.booking} target="_blank" rel="noopener noreferrer" className="btn-primary text-sm px-5 py-2 text-center">
+            Book a call
+          </a>
         </div>
       )}
     </header>

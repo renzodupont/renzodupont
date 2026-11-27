@@ -1,23 +1,25 @@
 # Renzo Dupont
 
-> Salesforce & Software Engineer with 18+ years building business systems, integrations, automation, and software platforms.
+> Technical leader and hands-on engineer with 18+ years shipping production systems. Delivery pipelines, agentic engineering with guardrails, and security reviews.
 
 - Website: https://renzodupont.com
-- Resume: https://renzodupont.com/resume
 - Email: renzo@renzodupont.com
+- Book a call: https://calendly.com/renzo-startupp/30min
 - Location: Lehi, Utah
 
-## Profile
+## What I take on
 
-Renzo Dupont is a Salesforce and software engineer. Public pages describe professional experience across Salesforce, integrations, automation, and software platforms. This site is a professional career profile, not a consulting intake funnel.
+- Pipeline ownership: GitHub Actions CI/CD, branch protection and approvals, release and migration scripting, environment strategy, resource and capacity planning.
+- Agentic engineering: agent orchestration (issue-to-pull-request flows, scheduled agents), guardrails for AI-written code, self-hosted LLM workers.
+- Security review: architecture and code reviews, audit logging, separation of test and live keys, least-privilege access, team security training. Engineering practice, not compliance consulting.
+- Technical leadership: assessments and roadmaps, oversight of development partners, platform consolidation, data migrations and tech-stack strategy.
 
 ## Selected work
 
-- OpenAva — Founder & Owner, 2024 – Present. Multi-tenant business platform shipping as Ava CRM and Agency OS.
-- Gargle, Inc. — Senior Engineer / Business Systems Architect, 2020 – Jul 2026.
-- DentalMarketing.net / 123 Postcards — historical Fractional CTO, previously Team Leader & Developer, 2013 – 2019 and 2021 – 2023.
-- Credilit S.A. — historical Fractional CTO, 2014 – 2025.
-
-## Focus
-
-Salesforce development, administration, integrations, and business systems.
+- Gargle — owned the full technology stack (15+ platforms), CI/CD and sandbox strategy, AI-coding guardrails, zero-downtime org merges, 75% spend reduction.
+- DentalMarketing.net — fractional CTO; rebuilt reporting on governed .NET APIs; led a distributed team.
+- HoneyGrid — generative-AI content pipelines on Cloudflare.
+- Dental Purchasing Partners — staffing marketplace and referrals app with audit logging and approval-gated payouts.
+- GOATcmo & C&B Partners — data migrations and tech-stack strategy.
+- OpenAva — founder; multi-tenant platform with agentic development workflow.
+- Credilit — fractional CTO; 11-year modernization onto Salesforce-backed self-service portals.
