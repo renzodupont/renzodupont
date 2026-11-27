@@ -320,3 +320,9 @@ body {
     animation: none;
   }
 }
+
+/* Approach section: a pulse travelling along the pipeline rail */
+@keyframes track-pulse {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(500%); }
+}
